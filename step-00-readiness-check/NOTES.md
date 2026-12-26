@@ -1,7 +1,7 @@
 # Step 00 notes: Are You Ready? Readiness Check
 
 Route: Semester edition / On my own / FDE Hackathon   (keep one)
-Hours: in class ___ · at home ___ · total ___
+Hours: in class 2 · at home 3 · total 5
 
 ## Tool versions
 
