@@ -1,7 +1,7 @@
 # Step 00 notes: Are You Ready? Readiness Check
 
 Route: Semester edition / On my own / FDE Hackathon   (keep one)
-Hours: in class 2 · at home 3 · total 5
+Hours: in class ___ · at home ___ · total ___
 
 ## Tool versions
 
@@ -19,13 +19,13 @@ Checked on 2026-12-26, on Windows 11.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Commit and push done; `step-00-done` tag still to add | (fill in, or "None") |
-| 2. The terminal | Yes | (fill in, or "None") |
-| 3. Reading TypeScript | Yes, on the second try | (fill in, or "None") |
-| 4. HTTP, JSON and APIs | Yes | (fill in, or "None") |
-| 5. SQL basics | Yes, on the second try | (fill in, or "None") |
-| 6. Keeping secrets safe | Yes, on the second try | (fill in, or "None") |
-| 7. Working with Claude in a Claude project | Yes, in the Code tab of Claude Desktop | (fill in, or "None") |
+| 1. Git and GitHub | Commit and push done; `step-00-done` tag still to add | "None" |
+| 2. The terminal | Yes | "None" |
+| 3. Reading TypeScript | Yes, on the second try | "None" |
+| 4. HTTP, JSON and APIs | Yes | "None" |
+| 5. SQL basics | Yes, on the second try | "None" |
+| 6. Keeping secrets safe | Yes, on the second try | "None" |
+| 7. Working with Claude in a Claude project | Yes, in the Code tab of Claude Desktop | "None" |
 
 ## Skill self-tests
 
@@ -36,6 +36,6 @@ Both self-tests fail on Windows. The scripts belong to the bootcamp, so they wer
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: basics of Typescripts, using github desktop, tagging. 
+- What was hard, and how I got past it: nothing was difficult but some of the questions i didnt read carefully so took another try
+- What I will learn next on my own: cloudflare, how MCPs can be setup and accessed
